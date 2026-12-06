@@ -1,0 +1,32 @@
+import RainbowFive
+
+#print axioms RainbowFive.Graph.mem_neighbors
+#print axioms RainbowFive.Graph.noFive_erase
+#print axioms RainbowFive.Graph.bipartite_erase
+#print axioms RainbowFive.Graph.proper_erase
+#print axioms RainbowFive.Graph.k23Free_erase
+#print axioms RainbowFive.erase_card_succ
+#print axioms RainbowFive.degreeSum_erase_add
+#print axioms RainbowFive.exists_min_degree_three
+#print axioms RainbowFive.degree_deficit_groups
+#print axioms RainbowFive.degree_five_of_groups_and_average
+#print axioms RainbowFive.Graph.exists_neighbor_fresh_color
+#print axioms RainbowFive.Graph.deg_le_freshNeighbors_add
+#print axioms RainbowFive.Graph.exists_three
+#print axioms RainbowFive.Graph.fresh_from_four
+#print axioms RainbowFive.Graph.high_no_four
+#print axioms RainbowFive.Graph.square_neighbor
+#print axioms RainbowFive.Graph.min_five_has_five
+#print axioms RainbowFive.Graph.square_low_neighbor
+#print axioms RainbowFive.Graph.chord_of_three
+#print axioms RainbowFive.Graph.fresh_neighbor_not_three
+#print axioms RainbowFive.Graph.no_square_low_neighbor
+#print axioms RainbowFive.Graph.group_of_square
+#print axioms RainbowFive.Graph.group_without_square
+#print axioms RainbowFive.Graph.exists_good_group
+#print axioms RainbowFive.Graph.rainbow_five_of_average
+#print axioms RainbowFive.cubeAdjacent_parity
+#print axioms RainbowFive.cube_common_neighbors
+#print axioms RainbowFive.Graph.cube_bipartite
+#print axioms RainbowFive.Graph.cube_k23_free
+#print axioms RainbowFive.Graph.rainbow_five_in_cube

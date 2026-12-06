@@ -1,0 +1,6 @@
+local assignments tried: 140; survived DFS checks: 18
+all implications passed; Q4, Q5 and folded Q4 boundary tests passed
+peak RSS: 7552 KiB
+real 0.02
+user 0.00
+sys 0.02

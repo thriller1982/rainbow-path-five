@@ -1,0 +1,9 @@
+cube cases 2400
+cube cases at or above 5 761
+cube cases with no five-edge path 17
+affine cases 80
+affine cases at or above 5 39
+peak RSS: 8960 KiB
+real 2.09
+user 2.09
+sys 0.00

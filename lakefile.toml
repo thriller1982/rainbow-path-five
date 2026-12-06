@@ -1,0 +1,6 @@
+name = "rainbow_path_five"
+defaultTargets = ["RainbowFive"]
+moreLeanArgs = ["-j1", "-M1024", "--trust=0"]
+
+[[lean_lib]]
+name = "RainbowFive"
