@@ -1,5 +1,7 @@
 # Five-edge rainbow paths at average degree five
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24894179.svg)](https://doi.org/10.5281/zenodo.24894179)
+
 By **[thriller1982](https://github.com/thriller1982)**.
 
 For a nonempty finite simple bipartite graph containing no K₂,₃ as a
@@ -28,3 +30,7 @@ working sets go under `.build-logs`. It does not publish or push anything.
 
 Source code and verification scripts: [MIT](LICENSE). Papers and
 documentation: [CC BY 4.0](LICENSE-DOCS).
+
+## Citation
+
+Cite the v1.0.0 source code and bilingual papers using the Zenodo version DOI [10.5281/zenodo.24894179](https://doi.org/10.5281/zenodo.24894179).
